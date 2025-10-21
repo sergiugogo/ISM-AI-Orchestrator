@@ -1,0 +1,113 @@
+# ======================================
+#  ISM AI Workflow Orchestrator Project
+#  (FastAPI + Streamlit + Docker)
+# ======================================
+
+# --- Python cache & artifacts ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# --- Virtual environments ---
+.venv/
+env/
+venv/
+ENV/
+.venv*/
+env*/
+venv*/
+
+# --- IDE / Editor settings ---
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# --- OS-specific junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Environment variables ---
+.env
+.env.local
+*.env.*
+
+# --- Cache & build ---
+.cache/
+build/
+dist/
+*.egg-info/
+*.egg
+
+# --- Chroma / local storage ---
+memory_store/
+chroma/
+chroma_data/
+chroma.sqlite3
+
+# --- Docker ---
+**/__pycache__/
+*.pid
+*.pid.lock
+*.sock
+*.log
+*.db
+*.db-journal
+
+# --- Node / JS (in case Streamlit gets custom UI) ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Streamlit generated files ---
+.streamlit/secrets.toml
+.streamlit/config.toml
+.streamlit/static/
+.streamlit/cache/
+
+# --- VSCode workspace & user data ---
+.vscode/
+*.code-workspace
+
+# --- Backup files ---
+*.bak
+*.swp
+*.tmp
+*.old
+
+# --- OS metadata ---
+ehthumbs.db
+Icon?
+Thumbs.db
+
+# --- Docker Compose related ---
+*.bak
+*.tmp
+*.log
+docker-compose.override.yml
+
+# --- Python bytecode ---
+*.py[cod]
+*$py.class
+
+# --- Misc ---
+*.sqlite3
+*.db
+*.pid
+*.pid.lock
+
+# --- Ignore local tests / debugging files ---
+test_*
+debug_*
+tmp/
+local_*
+
+# --- Ignore generated models or embeddings ---
+models/
+embeddings/
+checkpoints/
